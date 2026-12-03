@@ -9,3 +9,8 @@ de Sudoku 9×9 utilizando diferentes paradigmas de programação:
 - Orientado a objetos
 - Funcional
 - Lógico
+
+## Etapa 07 — Implementação lógica
+
+A versão em SWI-Prolog, as instruções de execução e as consultas comentadas
+estão em [logico/](logico/README.md).

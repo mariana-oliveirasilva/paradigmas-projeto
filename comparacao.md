@@ -1,9 +1,5 @@
 # ETAPA 05 --- COMPARAÇÃO ENTRE IMPERATIVO E POO
 
-Projeto: Sistema de Resolução e Validação de Sudoku 9×9
-
-Tag de entrega: P4-ETAPA-05
-
 ## 1. Introdução
 
 Esta etapa compara as duas implementações já produzidas para o mesmo

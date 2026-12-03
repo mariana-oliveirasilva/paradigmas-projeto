@@ -3,7 +3,7 @@
 0 representa uma posição vazia.
 """
 
-
+# Verifica se é o formato correto
 def entrada_valida(tabuleiro):
     if not isinstance(tabuleiro, list) or len(tabuleiro) != 9:
         return False
@@ -42,7 +42,7 @@ def numero_valido(tabuleiro, linha, coluna, numero):
 
     return True
 
-
+# Verifica se respeita as regras do sudoko
 def tabuleiro_inicial_valido(tabuleiro):
     for linha in range(9):
         for coluna in range(9):
@@ -70,7 +70,7 @@ def resolver(tabuleiro):
 
     for numero in range(1, 10):
         if numero_valido(tabuleiro, linha, coluna, numero):
-            # Alteração explícita do estado do tabuleiro.
+            
             tabuleiro[linha][coluna] = numero
 
             if resolver(tabuleiro):
@@ -120,7 +120,7 @@ def imprimir_tabuleiro(tabuleiro):
 
 
 def main():
-    # Exemplo da Etapa 02. Troque esta matriz para testar outros casos.
+    # Exemplo da Etapa 02. 
     tabuleiro = [
         [5, 3, 0, 0, 7, 0, 0, 0, 0],
         [6, 0, 0, 1, 9, 5, 0, 0, 0],
